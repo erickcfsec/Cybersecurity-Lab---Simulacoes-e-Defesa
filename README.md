@@ -99,6 +99,8 @@ Durante o desenvolvimento deste projeto, foram explorados:
 
 ---
 
-## 👨‍💻 Autor
+## 👤 Autor
 
 Erick Ferreira
+Estudante de Cibersegurança | Foco em Segurança Ofensiva
+
